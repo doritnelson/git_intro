@@ -1,1 +1,2 @@
-Dorit Dorsey 
+Dorit Dorsey
+nelsodor@oregonstate.edu
